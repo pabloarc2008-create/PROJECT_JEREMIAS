@@ -12,8 +12,8 @@ square.
 ## Hardware requeriments
 - ESP32 WROOM-32
 - 3 Servomotors SG90
-- A 5V Power supply or three 3.7V lithium batteries 4800mAH*
-*NOTE: You need to use a DC-DC regulator if you will use the bateteries.
+- A 5V Power supply or three 3.7V lithium batteries 4800mAH
+-NOTE: You'll need to use a DC-DC regulator if you use the bateteries.
 
 ## Software prerequisitesh
 - Visual Code compatible
