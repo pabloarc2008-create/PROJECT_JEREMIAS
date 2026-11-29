@@ -15,7 +15,7 @@ square.
 - A 5V Power supply or three 3.7V lithium batteries 4800mAH
 - **NOTE:** You'll need to use a DC-DC regulator if you use the bateteries.
 
-## Software prerequisitesh
+## Software prerequisites
 - Visual Code compatible
 - ROS2
 - PlatformIO
