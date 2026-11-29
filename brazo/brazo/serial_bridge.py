@@ -48,7 +48,8 @@ def main():
 
     node = rclpy.create_node('serial_bridge')
 
-    node.declare_parameter('host', '/dev/ttyUSB0')
+    # //serial_port to change//
+    node.declare_parameter('host', '/dev/ttyUSB0') 
     node.declare_parameter('baud_rate', 115200)
 
     arduino = set_arduino_conf(node)
