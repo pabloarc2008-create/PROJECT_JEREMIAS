@@ -31,4 +31,5 @@ in three diferent articulations to control his pencil's position.
 8. Also you need to change the serial port in the node serial_bridge.py at 'Jeremias_nodes' folder.
 
 ## Running Ros 2 nodes
+1.
 
